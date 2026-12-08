@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import { Poppins } from "next/font/google";
 import "./globals.css";
+
+import MouseProvider from "./mouseprovider/mouseprovider";
+import MousePointer from "./mouseprovider/mousepointer";
 
 const poppins = Poppins({
   variable: "--font-poppins",
@@ -37,7 +41,10 @@ export default function RootLayout({
       className={`${poppins.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        {children}
+        <MouseProvider>
+          <MousePointer />
+            {children}
+        </MouseProvider>
       </body>
     </html>
   );
