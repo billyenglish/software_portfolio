@@ -1,46 +1,41 @@
 "use client";
-import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa6";
+import { FaLinkedin, FaGithub, FaMedium,  } from "react-icons/fa6";
+import { IoMdMail } from "react-icons/io";
+import Link from "next/link";
 
-const navMenuIconFooter = [
-    { icon: <FaGithub />, id: 0 },
-    { icon: <FaLinkedin />, id: 1 },
-    { icon: <FaEnvelope />, id: 2 },
+const footerNavMenu = [
+    { icon: <FaLinkedin />, id: 0 },
+    { icon: <FaGithub />, id: 1 },
+    { icon: <FaMedium />, id: 2 },
+    { icon: <IoMdMail />, id: 3 },
 ];
 
 export default function Footer() {
 
-    const currentYear = new Date().getFullYear();
-
     return (
         <footer
             className="
-                absolute
-                bottom-0
-                w-screen
-                h-14
                 flex
                 justify-between
-                items-center
-                pt-8
-                pb-8
-                pl-8
-                pr-8
+                fixed
+                bottom-0
+                left-0
+                w-screen
+                pt-3
+                pb-3
+                pl-10
+                pr-10
+                z-30
             "
         >
             <div>
                 <p
                     className="
-                        flex
-                        items-center
-                        text-md
-                        font-medium
-                        gap-2
-                        cursor-pointer
+                        tracking-tight
+                        font-normal
                     "
                 >
-                    <span className="text-xl sm:text-md md:text-md font-medium">&copy;</span>
-                    <span>{currentYear}</span>
-                    <span className="text-md tracking-tighter">Billy English <span className="hidden md:inline lg:inline">| Software Engineer</span></span>
+                    &copy; {new Date().getFullYear()} Billy English. All rights reserved.
                 </p>
             </div>
 
@@ -51,16 +46,21 @@ export default function Footer() {
                         gap-6
                     "
                 >
-                    {navMenuIconFooter.map((items) => (
+                    {footerNavMenu.map((items) => (
                         <li
                             key={items.id}
                             className="
                                 text-2xl
-                                font-semibold
-                                cursor-pointer
                             "
                         >
-                            {items.icon}
+                            <Link
+                                href="/"
+                                className="
+                                    cursor-pointer
+                                "
+                            >
+                                {items.icon}
+                            </Link>
                         </li>
                     ))}
                 </ul>
