@@ -1,136 +1,121 @@
 "use client";
-import Nav from "../components/navigation";
+import Nav from "../components/nav";
 import Footer from "../components/footer";
-import Image from "next/image";
-import ProfileImage from "../images/billyenglish.jpeg";
 
 export default function About() {
+
     return (
         <>
             <Nav />
             <section
                 className="
-                    h-screen
-                    w-screen
                     flex
                     flex-col
-                    items-center
-                    justify-center
+                    min-h-screen
                 "
             >
                 <div
                     className="
                         flex
-                        h-5/7
-                        w-screen
+                        grow
+                        flex-col
+                        min-h-screen
                     "
                 >
-                    <article
+                    <header
                         className="
-                            w-screen
+                            h-[30vh]
+                            shrink-0
                             flex
-                            justify-center
                             items-center
+                            ml-10
                         "
                     >
-                        <div
-                            className="
-                                h-120
-                                w-100
-                                flex
-                            "
-                        >
-                            <Image
-                                src={ProfileImage}
-                                alt="Billy English Profile Image"
-                                className="
-                                    object-cover
-                                    grayscale-100
-                                    opacity-90
-                                    border-none
-                                    backdrop-blur-md
-                                "
-                            />
-                        </div>
-                    </article>
-                    <article
-                        className="
-                            w-screen
-                            flex
-                            flex-col
-                            justify-center
-                            gap-10
-                        "
-                    >
-                        <h2
-                            className="
-                                text-5xl
-                                font-extralight
-                                tracking-tighter
-                                text-left
-                            "
-                        >
-                            About
-                        </h2>
                         <div
                             className="
                                 flex
                                 flex-col
-                                gap-8
+                                gap-3
                             "
                         >
-                            <p
+                            <h2
                                 className="
-                                    flex
-                                    font-light
-                                    text-xl
-                                    tracking-tighter
-                                    text-start
-                                    leading-7
-                                    pr-6
+                                    text-lg
+                                    font-semibold
+                                    uppercase
+                                    tracking-tight
+                                    mt-10
                                 "
                             >
-                                I&apos;m a software developer transitioning from large-scale data center operations into software engineering.
-                                My background in infrastructure has given me hands-on experience troubleshooting Linux systems, working
-                                with production environments, responding to incidents, and solving technical problems under pressure.
-                            </p>
+                                01 / about me
+                            </h2>
+
+                            <h3
+                                className="
+                                    text-5xl
+                                    font-stretch-110%
+                                    font-bold
+                                "
+                            >
+                                A little about me.
+                            </h3>
 
                             <p
                                 className="
-                                    flex
+                                    text-lg
                                     font-light
-                                    text-xl
-                                    tracking-tighter
-                                    text-start
-                                    leading-7
-                                    pr-6
+                                    font-stretch-110%
                                 "
                             >
-                                Today, I focus on building modern full-stack applications using TypeScript, JavaScript, React, Next.js, Node.js,
-                                and PostgreSQL. I enjoy working across the stack—from designing responsive user interfaces to building APIs, working
-                                with databases, and thinking about how applications operate behind the scenes.
-                            </p>
-
-                            <p
-                                className="
-                                    flex
-                                    font-light
-                                    text-xl
-                                    tracking-tighter
-                                    text-start
-                                    leading-7
-                                    pr-6
-                                "
-                            >
-                                I&apos;m continuing to strengthen my software engineering skills through hands-on projects and am looking for an opportunity
-                                where I can contribute, learn from experienced engineers, and grow as a software engineer.
+                                Curiosity, problem-solving, and the path into software engineering.
                             </p>
                         </div>
+                    </header>
+                    <article
+                        className="
+                            flex
+                            grow
+                        "
+                    >
+                        <div
+                            className="
+                                grow
+                                w-1/2
+                                ml-10
+                            "
+                        >
+                            <div
+                                className="
+                                    profile-image
+                                    h-130
+                                    w-150
+                                    grayscale-75
+                                "
+                            >
+                            </div>
+                        </div>
+                        <div
+                            className="
+                                w-1/2
+                            "
+                        >
+                        </div>
+                    </article>
+                </div>
+                <div
+                    className="
+                        min-h-screen
+                    "
+                >
+                    <header>
+                        Header
+                    </header>
+                    <article>
+                        Artcile
                     </article>
                 </div>
             </section>
             <Footer />
         </>
-    );
-};
-
+    )
+}
