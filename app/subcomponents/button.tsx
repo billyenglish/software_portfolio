@@ -1,20 +1,28 @@
 "use client";
 
 type ButtonType = {
-    buttonText: string;
-    className: string;
+    title: string;
 }
 
 export default function Button({
-    buttonText,
-    className
-}: ButtonType) {
+    title
+}:ButtonType) {
 
     return (
         <button
-            className={className}
+            type="button"
+            className="
+                border
+                w-40
+                text-md
+                tracking-tighter
+                pt-1.5
+                pb-1.5
+                rounded-sm
+                cursor-pointer
+            "
         >
-            {buttonText}
+            {title}
         </button>
     );
 };
