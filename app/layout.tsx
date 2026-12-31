@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
-import type { ReactNode } from "react";
-import { Poppins } from "next/font/google";
+import { Poppins, Fuzzy_Bubbles } from "next/font/google";
 import "./globals.css";
 
 import MouseProvider from "./mouseprovider/mouseprovider";
@@ -22,6 +21,12 @@ const poppins = Poppins({
   ],
 });
 
+const fuzzyBubbles = Fuzzy_Bubbles({
+  variable: "--font-fuzzy-bubbles",
+  subsets: ["latin"],
+  weight: ["400", "700"],
+});
+
 export const metadata: Metadata = {
   title: "Billy English | Software Engineer",
   description: "Software Engineer Portfolio",
@@ -38,7 +43,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${poppins.variable} h-full antialiased`}
+      className={`${poppins.variable} ${fuzzyBubbles.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
         <MouseProvider>
