@@ -5,3 +5,10 @@
   background-position: center;
   background-size: cover;
 }
+
+.background-image {
+    background: url('./images/mathias-reding--6uN87kZrdE-unsplash.jpg');
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
