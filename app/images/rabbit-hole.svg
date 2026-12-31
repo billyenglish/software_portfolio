@@ -1,0 +1,50 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 200 150"
+  fill="none"
+>
+  <ellipse
+    cx="100" cy="115" rx="65" ry="17"
+    fill="#000000"
+  />
+
+  <!-- Left ear -->
+  <path
+    d="M79 116 C65 89 63 27 78 18
+       C95 7 102 65 98 115 Z"
+    fill="#F5F5F0"
+    stroke="#18181b"
+    stroke-width="3"
+  />
+
+  <!-- Right ear -->
+  <path
+    d="M101 115 C104 78 128 26 142 34
+       C157 44 130 94 118 116 Z"
+    fill="#F5F5F0"
+    stroke="#000000"
+    stroke-width="3"
+  />
+
+  <!-- Inner ears -->
+  <path
+    d="M85 101 Q74 55 81 37 Q91 56 90 101"
+    fill="#a1a1aa"
+  />
+
+  <path
+    d="M112 101 Q126 54 137 49 Q139 65 119 102"
+    fill="#a1a1aa"
+  />
+
+  <!-- Hand-drawn accents -->
+  <path
+    d="M35 85 L24 72
+       M23 101 L12 97
+       M159 81 L170 67
+       M175 99 L187 94"
+    stroke="#000000"
+    stroke-width="3"
+    stroke-linecap="round"
+  />
+</svg>
